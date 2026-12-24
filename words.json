@@ -570,7 +570,7 @@
     },
     {
       "id": 64,
-      "english": "not even, neither, nor",
+      "english": "neither, nor",
       "spanish": [
         "ni"
       ],
@@ -1232,7 +1232,7 @@
     },
     {
       "id": 135,
-      "english": "place, position",
+      "english": "place",
       "spanish": [
         "lugar",
         "sitio"
@@ -1324,7 +1324,8 @@
       "english": "no, none, nobody",
       "spanish": [
         "ninguno",
-        "ninguna"
+        "ninguna",
+        "nadie"
       ],
       "rank": 144,
       "category": "adjective"
@@ -1362,7 +1363,8 @@
       "id": 148,
       "english": "during",
       "spanish": [
-        "durante"
+        "durante",
+        "mientras"
       ],
       "rank": 148,
       "category": "adverb"
@@ -3412,7 +3414,9 @@
       "id": 366,
       "english": "sorrow",
       "spanish": [
-        "pesar"
+        "pesar",
+        "pena",
+        "dolor"
       ],
       "rank": 366,
       "category": "noun",
@@ -4239,7 +4243,8 @@
       "id": 451,
       "english": "out, outside, away",
       "spanish": [
-        "fuera"
+        "fuera",
+        "afuera"
       ],
       "rank": 451,
       "category": "adverb"
@@ -4451,7 +4456,7 @@
     },
     {
       "id": 473,
-      "english": "line",
+      "english": "line (shape)",
       "spanish": [
         "línea"
       ],
@@ -5355,7 +5360,7 @@
     },
     {
       "id": 568,
-      "english": "to initiate, start",
+      "english": "to initiate",
       "spanish": [
         "iniciar"
       ],
@@ -6125,7 +6130,7 @@
     },
     {
       "id": 651,
-      "english": "capital (money)",
+      "english": "capital",
       "spanish": [
         "capital"
       ],
@@ -6428,7 +6433,7 @@
     },
     {
       "id": 683,
-      "english": "environment, atmosphere",
+      "english": "environment",
       "spanish": [
         "ambiente"
       ],
@@ -7757,7 +7762,7 @@
     },
     {
       "id": 821,
-      "english": "to stay, remain",
+      "english": "to remain",
       "spanish": [
         "permanecer"
       ],
@@ -10703,7 +10708,9 @@
       "english": "slow",
       "spanish": [
         "lento",
-        "lenta"
+        "lenta",
+        "despacio",
+        "despacia"
       ],
       "rank": 1128,
       "category": "adjective"
@@ -11749,7 +11756,8 @@
       "id": 1237,
       "english": "politician",
       "spanish": [
-        "político"
+        "político",
+        "política"
       ],
       "rank": 1237,
       "category": "noun",
@@ -13025,7 +13033,8 @@
       "english": "you [informal/plural/Spain]",
       "spanish": [
         "os",
-        "vos"
+        "vos",
+        "vosotros"
       ],
       "rank": 1373,
       "category": "pronoun"
